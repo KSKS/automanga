@@ -1,0 +1,61 @@
+/* While the strip is active, hide the site's single-page viewer and pager. */
+html.automanga-on #tbBox,
+html.automanga-on #pagination,
+html.automanga-on #prev,
+html.automanga-on #next,
+html.automanga-on #pageSelect {
+  display: none !important;
+}
+
+#automanga-strip {
+  width: 100%;
+  margin: 8px auto 16px;
+  text-align: center;
+}
+
+#automanga-strip .am-page {
+  position: relative;
+  margin: 0 auto 6px;
+  min-height: 200px;
+}
+
+#automanga-strip .am-page img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+}
+
+#automanga-strip .am-label {
+  font: 12px/1.6 sans-serif;
+  color: #888;
+}
+
+#automanga-strip .am-error {
+  padding: 24px;
+  color: #c33;
+  font: 14px sans-serif;
+}
+
+#automanga-strip .am-error button,
+#automanga-strip .am-nav a {
+  margin: 0 6px;
+}
+
+#automanga-strip .am-nav {
+  padding: 16px 0;
+  font: 16px sans-serif;
+}
+
+#automanga-strip .am-nav a {
+  display: inline-block;
+  padding: 8px 20px;
+  border-radius: 4px;
+  background: #d33;
+  color: #fff;
+  text-decoration: none;
+}
+
+#automanga-strip .am-nav span {
+  color: #888;
+}
